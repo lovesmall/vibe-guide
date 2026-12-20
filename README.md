@@ -23,6 +23,7 @@
 
 - **直接用规则**：把 [`AGENTS.md`](AGENTS.md) 复制到你的项目根目录，大多数 AI 编程工具会自动读取它（部分工具使用 `CLAUDE.md` 等文件名，可按需改名或引用）。
 - **项目有界面时**：把 [`docs/ui-ux.md`](docs/ui-ux.md) 一起复制到项目的 `docs/` 目录，`AGENTS.md` 会引导 AI 在做界面前读它。
+- **项目有自动刷新的数据或长时间开着的页面时**：把 [`docs/realtime-and-load.md`](docs/realtime-and-load.md) 也复制到 `docs/` 目录。
 - **和 AI 协作时**：读 [与 AI 协作的工作流](docs/human-ai-workflow.md)，了解在每一步你这一侧要做什么、看什么。
 
 ## 目录
@@ -33,6 +34,7 @@
 
 - [`AGENTS.md`](AGENTS.md)：AI 工作规则。包括使用说明（规则分级、冲突时怎么取舍）、红线、沟通、设计、开发与测试（含“完成的定义”和 PR 描述结构）、部署、维护。
 - [`docs/ui-ux.md`](docs/ui-ux.md)：UI/UX 设计规则。布局与排版节奏、动效、点睛特效、交付前自检。AI 只在做界面时读取。
+- [`docs/realtime-and-load.md`](docs/realtime-and-load.md)：实时刷新与负载设计规则。新鲜度要求、读的成本不随历史增长、事件带范围、刷新不叠加、服务器上限、旧页面更新、负载验证。AI 在设计自动刷新或会增长的读取时读取。
 
 ### 给人读的章节
 
